@@ -15,7 +15,7 @@ export function WorkPage() {
           eyebrow: '(03) Case studies',
           title: 'Results you can|*count*.',
           lead: 'Every case shows the number we were hired to move, where it started and where it is now.',
-          primary: 'Book a call',
+          primary: 'Let's join us',
           primaryLink: '/#cta',
           secondary: 'See pricing',
           secondaryLink: '/pricing',

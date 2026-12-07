@@ -346,7 +346,7 @@ interface CtaProps extends Pal {
 // with --f (concentric, scaling out and fading) — the campaign launching. Right: live availability card (spots bar, local clock, team stack). ----
 const rwctInit = (n: string) => String(n || "").split(/\s+/).filter(Boolean).slice(0, 2).map((x) => x[0]).join("").toUpperCase()
 export default function RwCta(props: CtaProps) {
-  const { eyebrow = "(11) Free audit", heading = "Ready to be|*seen?*", sub = "", emailPlaceholder = "Work email", budgetLabel = "Monthly budget", budgets = "Under $2k/mo, $2k–$5k/mo, $5k–$10k/mo, $10k+/mo", button = "Get my free audit", buttonLink = "",
+  const { eyebrow = "(11) Free audit", heading = "Ready to be|*seen?*", sub = "", emailPlaceholder = "Work email", budgetLabel = "Monthly budget", budgets = "Under $2k/mo, $2k–$5k/mo, $5k–$10k/mo, $10k+/mo", button = "Let's join us", buttonLink = "",
     cardLabel = "Availability", spotsTitle = "3 spots left for Q4", spotsTotal = 8, spotsLeft = 3, spotsNote = "New clients start on the 1st of each month", clockLabel = "Our time", teamNote = "38 specialists on the team", privacy = "No spam. We reply within 2 hours.", bpHint = "auto" } = props
   const c = colorsOf(props); const { D, B, M } = fontsOf(props); useFonts(); const live = useLive(); const rm = useReduced(); const still = useStill(); const site = useSite()
   const Dh: CSSProperties = { ...D, fontWeight: props.customFonts ? D.fontWeight : ("var(--rw-font-dw, 700)" as any) }
@@ -461,7 +461,7 @@ addPropertyControls(RwCta, {
   emailPlaceholder: { type: ControlType.String, title: "Email field", defaultValue: "Work email" },
   budgetLabel: { type: ControlType.String, title: "Budget field", defaultValue: "Monthly budget" },
   budgets: { type: ControlType.String, title: "Budget options", description: "Comma list", defaultValue: "Under $2k/mo, $2k–$5k/mo, $5k–$10k/mo, $10k+/mo" },
-  button: { type: ControlType.String, title: "Button", defaultValue: "Get my free audit" },
+  button: { type: ControlType.String, title: "Button", defaultValue: "Let's join us" },
   buttonLink: { type: ControlType.Link, title: "Button link", description: "Empty = Booking Link on the Site CMS row. ?email=…&budget=… is added" },
   privacy: { type: ControlType.String, title: "Form note", defaultValue: "No spam. We reply within 2 hours." },
   cardLabel: { type: ControlType.String, title: "Card label", defaultValue: "Availability" },

@@ -221,7 +221,7 @@ export function Hero() {
             className="mt-1.5 flex w-full max-w-md flex-col justify-center gap-3 sm:max-w-none sm:flex-row"
           >
             <FancyButton href="#cta" variant="solid" icon={<Calendar className="h-4 w-4" />}>
-              Book a strategy call
+              Let's join us
             </FancyButton>
             <FancyButton href="#how" variant="ghost" icon={<ArrowUpRight className="h-4 w-4" />}>
               See how it works

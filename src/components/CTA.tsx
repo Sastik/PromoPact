@@ -80,7 +80,7 @@ export function CTA() {
                   type="submit"
                   className="mt-2 rounded-full bg-lime px-5 py-3.5 text-[15px] font-semibold text-ink transition hover:bg-lime-dim"
                 >
-                  Book my free audit
+                  Let's join us
                 </button>
               </div>
             </form>

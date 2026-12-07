@@ -427,10 +427,10 @@ const SgBrd = ({ cfg, M, D }: SgP) => (<div className="rwsg-ui rwsg-brd">
   </div>)
 
 export default function RwServiceGrid(props: ServiceGridProps) {
-  const { eyebrow = "(01) All channels", heading = "Pick one channel,|or *all six*.", intro = "Every channel below is run by a senior specialist, reported in one dashboard and billed as one monthly retainer. Mix them as you grow.", button = "Book a call", buttonLink = "",
+  const { eyebrow = "(01) All channels", heading = "Pick one channel,|or *all six*.", intro = "Every channel below is run by a senior specialist, reported in one dashboard and billed as one monthly retainer. Mix them as you grow.", button = "Let's join us", buttonLink = "",
     fromLabel = "From", exploreLabel = "Explore", liveLabel = "Live", waitLabel = "Waiting for signal", replayLabel = "Hover a card to replay it", includesCount = 3,
     seoQuery = "dentist near me", socialHandle = "@kettlebrook.coffee", socialPhoto, adsHeadline = "Free whitening with every new-patient visit", articleTitle = "How to rank #1 for “near me” searches",
-    webUrl = "yoursite.com/offer", brandName = "Kettlebrook", bpHint = "auto" } = props
+    webUrl = "yoursite.com/offer", brandName = "Linear", bpHint = "auto" } = props
   const c = colorsOf(props); const { D, B, M } = fontsOf(props); useFonts(); const live = useLive(); const rm = useReduced(); const still = useStill(); const site = useSite()
   const rows = useCMS("services", SEED.services || []); const n = rows.length
   const root = useRef<HTMLElement>(null); const grid = useRef<HTMLDivElement>(null)
@@ -652,7 +652,7 @@ addPropertyControls(RwServiceGrid, {
   eyebrow: { type: ControlType.String, title: "Eyebrow", defaultValue: "(01) All channels" },
   heading: { type: ControlType.String, title: "Heading", description: "| = line break, *word* = lime marker", defaultValue: "Pick one channel,|or *all six*." },
   intro: { type: ControlType.String, title: "Intro", displayTextArea: true, defaultValue: "Every channel below is run by a senior specialist, reported in one dashboard and billed as one monthly retainer. Mix them as you grow." },
-  button: { type: ControlType.String, title: "Button", defaultValue: "Book a call" },
+  button: { type: ControlType.String, title: "Button", defaultValue: "Let's join us" },
   buttonLink: { type: ControlType.Link, title: "Button link", description: "Empty = Booking Link on the Site CMS row" },
   fromLabel: { type: ControlType.String, title: "Price label", defaultValue: "From" },
   exploreLabel: { type: ControlType.String, title: "Card button", defaultValue: "Explore" },
@@ -666,5 +666,5 @@ addPropertyControls(RwServiceGrid, {
   adsHeadline: { type: ControlType.String, title: "Ad headline", defaultValue: "Free whitening with every new-patient visit" },
   articleTitle: { type: ControlType.String, title: "Article title", defaultValue: "How to rank #1 for “near me” searches" },
   webUrl: { type: ControlType.String, title: "Web address", defaultValue: "yoursite.com/offer" },
-  brandName: { type: ControlType.String, title: "Brand name", defaultValue: "Kettlebrook" },
+  brandName: { type: ControlType.String, title: "Brand name", defaultValue: "Linear" },
 })

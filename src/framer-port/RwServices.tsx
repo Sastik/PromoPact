@@ -430,7 +430,7 @@ export default function RwServices(props: ServicesProps) {
   const { eyebrow = "(02) Services", heading = "Six channels.|*One* growth plan.", intro = "SEO, social, ads, content, web and brand under one retainer, one team and one monthly report.", button = "All services", buttonLink = "/services",
     fromLabel = "From", exploreLabel = "Explore", includesLabel = "What's included", hint = "Scroll to switch channels, or pick one",
     seoQuery = "dentist near me", socialHandle = "@kettlebrook.coffee", socialPhoto, adsHeadline = "Free whitening with every new-patient visit", articleTitle = "How to rank #1 for “near me” searches",
-    webUrl = "yoursite.com/offer", brandName = "Kettlebrook", bpHint = "auto" } = props
+    webUrl = "yoursite.com/offer", brandName = "Linear", bpHint = "auto" } = props
   const c = colorsOf(props); const { D, B, M } = fontsOf(props); useFonts(); const live = useLive(); const rm = useReduced(); const still = useStill()
   const rows = useCMS("services", SEED.services || []); const n = rows.length
   const root = useRef<HTMLElement>(null); const acc = useRef<HTMLDivElement>(null)
@@ -712,5 +712,5 @@ addPropertyControls(RwServices, {
   adsHeadline: { type: ControlType.String, title: "Ad headline", defaultValue: "Free whitening with every new-patient visit" },
   articleTitle: { type: ControlType.String, title: "Article title", defaultValue: "How to rank #1 for “near me” searches" },
   webUrl: { type: ControlType.String, title: "Web address", defaultValue: "yoursite.com/offer" },
-  brandName: { type: ControlType.String, title: "Brand name", defaultValue: "Kettlebrook" },
+  brandName: { type: ControlType.String, title: "Brand name", defaultValue: "Linear" },
 })

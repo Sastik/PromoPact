@@ -344,7 +344,7 @@ interface FaqProps extends Pal {
 // ---- THE ANSWERS: a sticky left column (heading + an ink "Still unsure?" card) and an accordion on the right. A lime signal line fills down the
 // left edge of the list with the scroll; each question it reaches lights a lime dot (reached). ----
 export default function RwFaq(props: FaqProps) {
-  const { eyebrow = "(09) FAQ", heading = "Questions,|*answered*.", cardLabel = "Still unsure?", cardTitle = "Ask us on a free 30-minute call.", cardBody = "", button = "Book a call", buttonLink = "", emailLabel = "Or write to", replyNote = "We reply within 2 hours", firstOpen = true, bpHint = "auto" } = props
+  const { eyebrow = "(09) FAQ", heading = "Questions,|*answered*.", cardLabel = "Still unsure?", cardTitle = "Ask us on a free 30-minute call.", cardBody = "", button = "Let's join us", buttonLink = "", emailLabel = "Or write to", replyNote = "We reply within 2 hours", firstOpen = true, bpHint = "auto" } = props
   const c = colorsOf(props); const { D, B, M } = fontsOf(props); useFonts(); const live = useLive(); const rm = useReduced(); const still = useStill(); const site = useSite()
   const Dh: CSSProperties = { ...D, fontWeight: props.customFonts ? D.fontWeight : ("var(--rw-font-dw, 700)" as any) }
   const root = useRef<HTMLElement>(null); const list = useRef<HTMLDivElement>(null); const { w } = useSize(root, bpHint); const phone = w < 810, tab = w >= 810 && w < 1100
@@ -459,7 +459,7 @@ addPropertyControls(RwFaq, {
   cardLabel: { type: ControlType.String, title: "Card label", defaultValue: "Still unsure?" },
   cardTitle: { type: ControlType.String, title: "Card title", defaultValue: "Ask us on a free 30-minute call.", displayTextArea: true },
   cardBody: { type: ControlType.String, title: "Card text", defaultValue: "We look at your site, socials and ads live, and you keep the plan either way.", displayTextArea: true },
-  button: { type: ControlType.String, title: "Button", defaultValue: "Book a call" },
+  button: { type: ControlType.String, title: "Button", defaultValue: "Let's join us" },
   buttonLink: { type: ControlType.Link, title: "Button link", description: "Empty = Booking Link on the Site CMS row" },
   emailLabel: { type: ControlType.String, title: "Email label", defaultValue: "Or write to" },
   replyNote: { type: ControlType.String, title: "Reply note", defaultValue: "We reply within 2 hours" },

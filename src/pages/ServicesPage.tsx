@@ -16,7 +16,7 @@ export function ServicesPage() {
           eyebrow: '(02) Services',
           title: 'Six channels.|*One* growth plan.',
           lead: 'SEO, social media, paid ads, content, web design and branding from one team, planned together and reported in plain numbers.',
-          primary: 'Book a call',
+          primary: 'Let's join us',
           primaryLink: '/#cta',
           secondary: 'See pricing',
           secondaryLink: '/pricing',

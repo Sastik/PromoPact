@@ -353,9 +353,9 @@ const PH_DOTS: [number, number][] = Array.from({ length: 56 }, (_, i) => { const
 const phCount = (txt: string, p: number) => { const m = String(txt).match(/^([^\d]*)([\d.,]+)(.*)$/); if (!m) return txt; const n = parseFloat(m[2].replace(/,/g, "")); if (!isFinite(n)) return txt; const dec = (m[2].split(".")[1] || "").length; const v = n * p; return `${m[1]}${dec ? v.toFixed(dec) : Math.round(v).toLocaleString("en-US")}${m[3]}` }
 export default function RwPageHero(props: PageHeroProps) {
   const { ground = "chalk", object = "pulse", eyebrow = "(Services) What we do", title = "Growth on|*every* channel.", lead = "SEO, social media, paid ads, content, web design and branding. One team, one monthly retainer and one report in plain numbers.",
-    primary = "Book a call", primaryLink = "", secondary = "See pricing", secondaryLink = "/pricing", meta = "SEO;Social media;Paid ads;Content;Web design;Branding", scrollCue = "Scroll",
+    primary = "Let's join us", primaryLink = "", secondary = "See pricing", secondaryLink = "/pricing", meta = "SEO;Social media;Paid ads;Content;Web design;Branding", scrollCue = "Scroll",
     chips = "❤|1.2k likes on one reel;★|New 5-star review;#1|“dentist near me”", centerLabel = "Your brand",
-    chartLabel = "Organic traffic · last 12 months", chartKpi = "+212%", chartSub = "vs. the year before", chartStats = "Leads:2,940;CTR:4.8%;ROAS:6.2×", chartPop = "New lead · Haven Realty", chartPoints = "12,18,16,24,22,31,36,34,45,52,61,74",
+    chartLabel = "Organic traffic · last 12 months", chartKpi = "+212%", chartSub = "vs. the year before", chartStats = "Leads:2,940;CTR:4.8%;ROAS:6.2×", chartPop = "New lead · Vercel", chartPoints = "12,18,16,24,22,31,36,34,45,52,61,74",
     query = "marketing agency near me", ourTitle = "", ourDomain = "", others = "Top 10 marketing agencies of 2026 — a ranked list;Marketing agency pricing: what to expect;How to choose a digital agency", searchPop = "+318 clicks this week", bpHint = "auto" } = props
   const c = colorsOf(props); const { D, B, M } = fontsOf(props); useFonts(); const live = useLive(); const rm = useReduced(); const still = useStill(); const site = useSite()
   const root = useRef<HTMLElement>(null); const obj = useRef<HTMLDivElement>(null)
@@ -574,7 +574,7 @@ addPropertyControls(RwPageHero, {
   eyebrow: { type: ControlType.String, title: "Eyebrow", defaultValue: "(Services) What we do" },
   title: { type: ControlType.String, title: "Title", description: "The page's h1. | = line break, *words* = lime highlight", displayTextArea: true, defaultValue: "Growth on|*every* channel." },
   lead: { type: ControlType.String, title: "Lead", displayTextArea: true, defaultValue: "SEO, social media, paid ads, content, web design and branding. One team, one monthly retainer and one report in plain numbers." },
-  primary: { type: ControlType.String, title: "Primary button", description: "Empty = hidden", defaultValue: "Book a call" },
+  primary: { type: ControlType.String, title: "Primary button", description: "Empty = hidden", defaultValue: "Let's join us" },
   primaryLink: { type: ControlType.Link, title: "Primary link", description: "Empty = Booking Link on the Site CMS row" },
   secondary: { type: ControlType.String, title: "Second button", description: "Empty = hidden", defaultValue: "See pricing" },
   secondaryLink: { type: ControlType.Link, title: "Second link", defaultValue: "/pricing" },
@@ -587,7 +587,7 @@ addPropertyControls(RwPageHero, {
   chartSub: { type: ControlType.String, title: "KPI note", defaultValue: "vs. the year before", hidden: (p: any) => p.object !== "chart" },
   chartPoints: { type: ControlType.String, title: "Chart points", description: "Comma numbers, left → right", defaultValue: "12,18,16,24,22,31,36,34,45,52,61,74", hidden: (p: any) => p.object !== "chart" },
   chartStats: { type: ControlType.String, title: "Chart stats", description: "Label:value; …", defaultValue: "Leads:2,940;CTR:4.8%;ROAS:6.2×", hidden: (p: any) => p.object !== "chart" },
-  chartPop: { type: ControlType.String, title: "Chart pop-up", defaultValue: "New lead · Haven Realty", hidden: (p: any) => p.object !== "chart" },
+  chartPop: { type: ControlType.String, title: "Chart pop-up", defaultValue: "New lead · Vercel", hidden: (p: any) => p.object !== "chart" },
   query: { type: ControlType.String, title: "Search query", defaultValue: "marketing agency near me", hidden: (p: any) => p.object !== "search" },
   ourTitle: { type: ControlType.String, title: "Our result title", description: "Empty = Name · Descriptor in City (Site CMS row)", defaultValue: "", hidden: (p: any) => p.object !== "search" },
   ourDomain: { type: ControlType.String, title: "Our domain", description: "Empty = the domain of the Site email", defaultValue: "", hidden: (p: any) => p.object !== "search" },

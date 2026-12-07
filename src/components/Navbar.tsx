@@ -56,7 +56,7 @@ export function Navbar() {
             icon={<Calendar className="h-3.5 w-3.5" />}
             className="hidden sm:inline-flex"
           >
-            Book a call
+            Let's join us
           </FancyButton>
           <button
             type="button"
@@ -83,7 +83,7 @@ export function Navbar() {
               </a>
             ))}
             <a href="#cta" onClick={() => setOpen(false)} className="mt-2 text-lime">
-              Book a call
+              Let's join us
             </a>
           </div>
         </div>

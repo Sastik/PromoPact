@@ -30,7 +30,7 @@ export function Partners() {
                 <span className="absolute inset-0 rounded-full border border-lime" />
                 <span className="h-1.5 w-1.5 rounded-full bg-lime animate-pulse-dot" />
               </span>
-              Last ping · Haven Realty · +122
+              Last ping · Vercel · +122
             </div>
           </Reveal>
         </div>

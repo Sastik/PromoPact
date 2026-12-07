@@ -58,7 +58,7 @@ export function SiteShell() {
         {...({
           style: full,
           links: 'Services:/services, Work:/work, Pricing:/pricing, About:/about, Blog:/blog',
-          ctaLabel: 'Book a call',
+          ctaLabel: 'Let's join us',
           ctaLink: '/#cta',
         } as any)}
       />

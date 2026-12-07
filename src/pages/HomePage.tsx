@@ -24,7 +24,7 @@ export function HomePage() {
           eyebrow: 'Early access · 12 spots left',
           subCopy:
             'PromoPact is an AI-powered B2B marketing exchange. Companies promote each other, warm audiences together, and grow organically — without spending on ads.',
-          primary: 'Book a strategy call',
+          primary: 'Let's join us',
           primaryLink: '/#cta',
           secondary: 'See how it works',
           secondaryLink: '/services',
@@ -42,7 +42,9 @@ export function HomePage() {
         {...({
           eyebrow: '(00) Partners',
           heading: '{n} brands|*on our radar*.',
-          line: 'SaaS, clinics, cafés and national brands. Every one of them came to exchange attention — not buy it.',
+          line: 'SaaS and growth teams exchanging attention — not buying ads.',
+          clients:
+            'TargetGrid, Linear, Notion, Vercel, Figma, Stripe, Loom, Cal.com, Supabase, Clerk',
           style: full,
         } as any)}
       />

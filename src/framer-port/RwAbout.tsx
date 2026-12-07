@@ -359,8 +359,8 @@ const AbIcon = ({ k }: { k: number }) => k === 0 ? (<svg viewBox="0 0 24 24" ari
   : (<svg viewBox="0 0 24 24" aria-hidden><rect x="4" y="10.5" width="16" height="10" rx="2.5" /><path d="M8 10.5V7.5a4 4 0 0 1 7.6-1.8" /><circle cx="12" cy="15.5" r="1.4" /></svg>)
 export default function RwAbout(props: AboutProps) {
   const { eyebrow = "About Reachwise", heading = "We put brands|*in front of people*.", lead = "Reachwise is a digital marketing agency in New York. Since 2016 we have helped 140+ brands get found on search, stopped on social and chosen over the competition — and we report every result in plain numbers.",
-    facts = "Founded 2016;38 people;New York + remote", primary = "Book a call", primaryLink = "", secondary = "See our work", secondaryLink = "/work",
-    photo1, photo2, photo3, captions = "Monday strategy review;Content sprint · week 32;Client workshop · Lumen Skin",
+    facts = "Founded 2016;38 people;New York + remote", primary = "Let's join us", primaryLink = "", secondary = "See our work", secondaryLink = "/work",
+    photo1, photo2, photo3, captions = "Monday strategy review;Content sprint · week 32;Client workshop · Figma",
     storyEyebrow = "(01) Our story", storyHeading = "Ten years of|*reaching people*.", story = "2016:Two people, one laptop in Brooklyn;2018:First 20 clients, all local;2020:Paid ads team joins;2022:38 people, New York + remote;2025:140+ brands grown;2026:Your brand next", scrollHint = "Scroll to follow the signal",
     valuesEyebrow = "(02) How we work", valuesHeading = "Three rules we|*don't break*.", values = "Numbers over opinions:Every decision starts with data from your own accounts, not a hunch or a trend.;One team, every channel:SEO, social, ads and content are planned together, so they all push the same way.;No long contracts:Month to month after the first 90 days. We keep clients by getting results.",
     hiringLabel = "We're hiring", hiringCount = "3 roles", hiringText = "SEO strategist, social media producer, paid ads specialist", hiringLink = "/careers", hiringButton = "See open roles", bpHint = "auto" } = props
@@ -586,14 +586,14 @@ addPropertyControls(RwAbout, {
   heading: { type: ControlType.String, title: "Heading", description: "| = line break, *words* = lime marker", displayTextArea: true, defaultValue: "We put brands|*in front of people*." },
   lead: { type: ControlType.String, title: "Lead", displayTextArea: true, defaultValue: "Reachwise is a digital marketing agency in New York. Since 2016 we have helped 140+ brands get found on search, stopped on social and chosen over the competition — and we report every result in plain numbers." },
   facts: { type: ControlType.String, title: "Facts", description: "fact; fact; …", defaultValue: "Founded 2016;38 people;New York + remote" },
-  primary: { type: ControlType.String, title: "Primary button", defaultValue: "Book a call" },
+  primary: { type: ControlType.String, title: "Primary button", defaultValue: "Let's join us" },
   primaryLink: { type: ControlType.Link, title: "Primary link", description: "Empty = Booking Link on the Site CMS row" },
   secondary: { type: ControlType.String, title: "Second button", defaultValue: "See our work" },
   secondaryLink: { type: ControlType.Link, title: "Second link", defaultValue: "/work" },
   photo1: { type: ControlType.ResponsiveImage, title: "Photo 1", description: "Empty = the studio stand-in photo" },
   photo2: { type: ControlType.ResponsiveImage, title: "Photo 2", description: "Empty = the studio stand-in photo" },
   photo3: { type: ControlType.ResponsiveImage, title: "Photo 3", description: "Empty = the studio stand-in photo" },
-  captions: { type: ControlType.String, title: "Photo captions", description: "caption; caption; caption", displayTextArea: true, defaultValue: "Monday strategy review;Content sprint · week 32;Client workshop · Lumen Skin" },
+  captions: { type: ControlType.String, title: "Photo captions", description: "caption; caption; caption", displayTextArea: true, defaultValue: "Monday strategy review;Content sprint · week 32;Client workshop · Figma" },
   storyEyebrow: { type: ControlType.String, title: "Story eyebrow", defaultValue: "(01) Our story" },
   storyHeading: { type: ControlType.String, title: "Story heading", displayTextArea: true, defaultValue: "Ten years of|*reaching people*." },
   story: { type: ControlType.String, title: "Story", description: "Year:Text; Year:Text; …", displayTextArea: true, defaultValue: "2016:Two people, one laptop in Brooklyn;2018:First 20 clients, all local;2020:Paid ads team joins;2022:38 people, New York + remote;2025:140+ brands grown;2026:Your brand next" },

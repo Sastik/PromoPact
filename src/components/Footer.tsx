@@ -54,7 +54,7 @@ export function Footer() {
               href="#cta"
               className="mt-6 inline-flex items-center gap-2 rounded-full bg-lime px-4 py-3 text-[14px] font-semibold text-ink"
             >
-              Book a strategy call
+              Let's join us
               <span className="grid h-8 w-8 place-items-center rounded-full bg-ink text-lime">
                 <Calendar className="h-3.5 w-3.5" />
               </span>

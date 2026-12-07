@@ -346,7 +346,7 @@ interface FooterProps extends Pal {
 // The pointer is a signal: a lime ring follows it over the wordmark and lights the letters inside it (CSS mask at --fx/--fy/--fr). Touch = it pulses on its own. ----
 const RwftMark = ({ s = 30 }: { s?: number }) => (<svg width={s} height={s} viewBox="0 0 32 32" aria-hidden><circle cx="16" cy="16" r="15" fill="var(--rw-brass)" /><circle cx="16" cy="16" r="3.4" fill="var(--rw-ink)" /><path d="M10.2 21.8a8.2 8.2 0 0 1 0-11.6M21.8 10.2a8.2 8.2 0 0 1 0 11.6" fill="none" stroke="var(--rw-ink)" strokeWidth="2.4" strokeLinecap="round" /></svg>)
 export default function RwFooter(props: FooterProps) {
-  const { reveal = true, layer = 9, blurb = "", button = "Book a strategy call", buttonLink = "", servicesTitle = "Services", companyTitle = "Company", company = "About:/about, Work:/work, Team:/about#team, Careers:/careers, Contact:/contact",
+  const { reveal = true, layer = 9, blurb = "", button = "Let's join us", buttonLink = "", servicesTitle = "Services", companyTitle = "Company", company = "About:/about, Work:/work, Team:/about#team, Careers:/careers, Contact:/contact",
     resourcesTitle = "Resources", resources = "Blog:/blog, Pricing:/pricing, FAQ:/#faq", contactTitle = "Contact", wordmark = "", hint = "Move over the name", legal = "Privacy:/privacy, Terms:/terms, Cookies:/cookies",
     madeWith = "Made with Framer", madeWithLink = "https://www.framer.com", clockLabel = "Local time", bpHint = "auto" } = props
   const c = colorsOf(props); const { D, B, M } = fontsOf(props); useFonts(); const live = useLive(); const rm = useReduced(); const still = useStill(); const site = useSite()
@@ -477,7 +477,7 @@ const CSS_FOOTER = `
 addPropertyControls(RwFooter, {
   ...COLOR_CONTROLS, ...FONT_CONTROLS, ...BP_CONTROL, ...REVEAL_CONTROLS,
   blurb: { type: ControlType.String, title: "Blurb", description: "Empty = Tagline on the Site CMS row", defaultValue: "", displayTextArea: true },
-  button: { type: ControlType.String, title: "Button", defaultValue: "Book a strategy call" },
+  button: { type: ControlType.String, title: "Button", defaultValue: "Let's join us" },
   buttonLink: { type: ControlType.Link, title: "Button link", description: "Empty = Booking Link on the Site CMS row" },
   servicesTitle: { type: ControlType.String, title: "Services title", description: "Links come from the Services CMS", defaultValue: "Services" },
   companyTitle: { type: ControlType.String, title: "Company title", defaultValue: "Company" },

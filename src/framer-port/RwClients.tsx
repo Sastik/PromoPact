@@ -358,7 +358,7 @@ const clPolar = (n: number) => n === 10 ? CL_TEN.map(([a, r, l]) => ({ a, r, l: 
 const clNorm = (a: number) => ((a % 360) + 360) % 360
 export default function RwClients(props: ClientsProps) {
   const { eyebrow = "(00) Clients", heading = "{n} brands|*on our radar*.", line = "Local clinics, cafés and online shops to national brands. Every one of them came to us to be found by more of the right people.",
-    clientsCount = "", ratingLine = "", clients = "Northside Dental, Kettlebrook Coffee, Fitloop, Haven Realty, Lumen Skin, Orbit Legal, Parcel & Co, Verde Studio, Tallow, Brightline",
+    clientsCount = "", ratingLine = "", clients = "TargetGrid, Linear, Notion, Vercel, Figma, Stripe, Loom, Cal.com, Supabase, Clerk",
     badges = "+212%;+96k;6.2×;+122;$142k;57 consults;+88%;+3.1×;+64%;+41k", rings = "Local;Regional;National;Global", readout = "Last ping", bpHint = "auto" } = props
   const c = colorsOf(props); const { D, B, M } = fontsOf(props); useFonts(); const live = useLive(); const rm = useReduced(); const still = useStill(); const site = useSite()
   const root = useRef<HTMLElement>(null); const scope = useRef<HTMLDivElement>(null); const sweep = useRef<HTMLDivElement>(null); const rd = useRef<HTMLSpanElement>(null)
@@ -497,7 +497,7 @@ addPropertyControls(RwClients, {
   line: { type: ControlType.String, title: "Line", displayTextArea: true, defaultValue: "Local clinics, cafés and online shops to national brands. Every one of them came to us to be found by more of the right people." },
   clientsCount: { type: ControlType.String, title: "Clients count", description: "Empty = Clients Count on the Site CMS row", defaultValue: "" },
   ratingLine: { type: ControlType.String, title: "Rating line", description: "Empty = Rating + Reviews Count on the Site CMS row", defaultValue: "" },
-  clients: { type: ControlType.String, title: "Client names", description: "Comma list — each becomes a blip on the radar", displayTextArea: true, defaultValue: "Northside Dental, Kettlebrook Coffee, Fitloop, Haven Realty, Lumen Skin, Orbit Legal, Parcel & Co, Verde Studio, Tallow, Brightline" },
+  clients: { type: ControlType.String, title: "Client names", description: "Comma list — each becomes a blip on the radar", displayTextArea: true, defaultValue: "TargetGrid, Linear, Notion, Vercel, Figma, Stripe, Loom, Cal.com, Supabase, Clerk" },
   badges: { type: ControlType.String, title: "Growth badges", description: "; list, same order as the names", displayTextArea: true, defaultValue: "+212%;+96k;6.2×;+122;$142k;57 consults;+88%;+3.1×;+64%;+41k" },
   rings: { type: ControlType.String, title: "Ring labels", description: "; list, inside → out", defaultValue: "Local;Regional;National;Global" },
   readout: { type: ControlType.String, title: "Readout label", defaultValue: "Last ping" },

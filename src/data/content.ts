@@ -1,14 +1,14 @@
 export const partners = [
-  { name: 'Northside Dental', metric: '+212%' },
-  { name: 'Kettlebrook Coffee', metric: '+96k' },
-  { name: 'Fitloop', metric: '6.2×' },
-  { name: 'Haven Realty', metric: '+122' },
-  { name: 'Lumen Skin', metric: '$142k' },
-  { name: 'Orbit Legal', metric: '57 consults' },
-  { name: 'Parcel & Co', metric: '+88%' },
-  { name: 'Verde Studio', metric: '+3.1×' },
-  { name: 'Tallow', metric: '+64%' },
-  { name: 'Brightline', metric: '+41k' },
+  { name: 'TargetGrid', metric: '+212%' },
+  { name: 'Linear', metric: '+96k' },
+  { name: 'Notion', metric: '6.2×' },
+  { name: 'Vercel', metric: '+122' },
+  { name: 'Figma', metric: '$142k' },
+  { name: 'Stripe', metric: '57 consults' },
+  { name: 'Loom', metric: '+88%' },
+  { name: 'Cal.com', metric: '+3.1×' },
+  { name: 'Supabase', metric: '+64%' },
+  { name: 'Clerk', metric: '+41k' },
 ]
 
 export const steps = [
@@ -96,7 +96,7 @@ export const steps = [
 
 export const caseStudies = [
   {
-    name: 'Northside Dental',
+    name: 'TargetGrid',
     before: '4,200',
     after: '38,900',
     label: 'Partner reach / mo',
@@ -107,7 +107,7 @@ export const caseStudies = [
     tags: ['LinkedIn', 'Partners'],
   },
   {
-    name: 'Kettlebrook Coffee',
+    name: 'Linear',
     before: '8,100',
     after: '96,400',
     label: 'Impressions / mo',
@@ -118,7 +118,7 @@ export const caseStudies = [
     tags: ['Instagram', 'Community'],
   },
   {
-    name: 'Fitloop',
+    name: 'Notion',
     before: '1.4×',
     after: '6.2×',
     label: 'Referral ROAS',
@@ -129,7 +129,7 @@ export const caseStudies = [
     tags: ['Product Hunt', 'X'],
   },
   {
-    name: 'Haven Realty',
+    name: 'Vercel',
     before: '14',
     after: '122',
     label: 'Qualified leads / mo',
@@ -140,7 +140,7 @@ export const caseStudies = [
     tags: ['LinkedIn', 'Local'],
   },
   {
-    name: 'Lumen Skin',
+    name: 'Figma',
     before: '$18k',
     after: '$142k',
     label: 'Launch week revenue',
@@ -151,7 +151,7 @@ export const caseStudies = [
     tags: ['Instagram', 'Launch'],
   },
   {
-    name: 'Orbit Legal',
+    name: 'Stripe',
     before: '9',
     after: '57',
     label: 'Consults / mo',
@@ -205,14 +205,14 @@ export const stats = [
 ]
 
 export const liveFeed = [
-  'New partner match · Haven Realty · 2 min ago',
-  'Promo approved · Northside Dental · 6 min ago',
-  'Reel passed 48k views · Kettlebrook Coffee · 11 min ago',
-  'Exchange live · Fitloop × Orbit Legal · 18 min ago',
-  '#1 launch day · Lumen Skin · 26 min ago',
-  '5-star review · Orbit Legal · 34 min ago',
-  'New lead from partner post · Northside Dental · 41 min ago',
-  '212 new followers · Lumen Skin · 1 h ago',
+  'New partner match · Vercel · 2 min ago',
+  'Promo approved · TargetGrid · 6 min ago',
+  'Reel passed 48k views · Linear · 11 min ago',
+  'Exchange live · Notion × Stripe · 18 min ago',
+  '#1 launch day · Figma · 26 min ago',
+  '5-star review · Stripe · 34 min ago',
+  'New lead from partner post · TargetGrid · 41 min ago',
+  '212 new followers · Figma · 1 h ago',
 ]
 
 export const team = [
@@ -227,7 +227,7 @@ export const team = [
 export const reviews = [
   {
     name: 'David Kim',
-    role: 'Partner · Orbit Legal',
+    role: 'Partner · Stripe',
     metric: '57 consults/mo',
     quote:
       'Clients now mention our LinkedIn partner posts in the first call. That never happened before.',
@@ -235,7 +235,7 @@ export const reviews = [
   },
   {
     name: 'Elena Rossi',
-    role: 'Founder · Lumen Skin',
+    role: 'Founder · Figma',
     metric: '$142k launch week',
     quote:
       'We coordinated PromoPact drops and sold out twice in the first month — without buying ads.',
@@ -243,7 +243,7 @@ export const reviews = [
   },
   {
     name: 'Tom Alvarez',
-    role: 'Broker · Haven Realty',
+    role: 'Broker · Vercel',
     metric: '122 leads/mo',
     quote:
       'Seller leads every week from partner audiences. We stopped buying leads from portals.',
@@ -251,7 +251,7 @@ export const reviews = [
   },
   {
     name: 'Priya Nair',
-    role: 'Growth lead · Fitloop',
+    role: 'Growth lead · Notion',
     metric: '6.2× ROAS',
     quote:
       'The first platform that talks about exchanged attention, not clicks. Warm traffic paid back fast.',
@@ -259,7 +259,7 @@ export const reviews = [
   },
   {
     name: 'Marcus Bell',
-    role: 'Co-founder · Kettlebrook Coffee',
+    role: 'Co-founder · Linear',
     metric: '96k followers',
     quote:
       'AI drafts look like us. We approve, partners post, and both brands grow.',

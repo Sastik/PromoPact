@@ -371,10 +371,10 @@ vec3 c=mix(grey,col*mix(1.,.86,uDim),reach);c=mix(c,uLime,clamp(rim,0.,1.)*.62);
 float vg=smoothstep(.45,1.,s.y)*.55+(1.-smoothstep(0.,.2,s.y))*.28;c*=1.-vg;
 gl_FragColor=vec4(c,1.);}`
 export default function RwHero(props: Partial<HeroProps> & Record<string, any>) {
-  const { photo, focusX = 50, focusY = 50, eyebrow = "", heading = "Get seen by|the *right crowd.*", subCopy = "", primary = "Book a strategy call", primaryLink = "", secondary = "See our work", secondaryLink = "/work",
+  const { photo, focusX = 50, focusY = 50, eyebrow = "", heading = "Get seen by|the *right crowd.*", subCopy = "", primary = "Let's join us", primaryLink = "", secondary = "See our work", secondaryLink = "/work",
     chips = "❤|1.2k likes on one reel;+|86 new followers;★|New 5-star review;#1|“dentist near me”;●|12 leads today;↗|CTR up to 4.8%;✓|Call booked · Tue 10:30;◎|+318 profile visits;▶|48k video views;$|ROAS 6.2×", services = "SEO, Social media, Paid ads, Content",
     counterLabel = "People reached for clients this month", counterStart = 1284300, hint = "Move to reach · click to launch a campaign",
-    showNav = true, navLinks = "Services:/services, Work:/work, Pricing:/pricing, About:/about, Blog:/blog", navCta = "Book a call", bpHint = "auto" } = props
+    showNav = true, navLinks = "Services:/services, Work:/work, Pricing:/pricing, About:/about, Blog:/blog", navCta = "Let's join us", bpHint = "auto" } = props
   const c = colorsOf(props); const { D, B, M } = fontsOf(props); useFonts(); const live = useLive(); const rm = useReduced(); const still = useStill(); const site = useSite()
   const root = useRef<HTMLElement>(null); const cv = useRef<HTMLCanvasElement>(null); const curEl = useRef<HTMLDivElement>(null); const copyEl = useRef<HTMLDivElement>(null)
   const { w, vh } = useSize(root, bpHint)
@@ -598,7 +598,7 @@ addPropertyControls(RwHero, {
   eyebrow: { type: ControlType.String, title: "Eyebrow", description: "Empty = the Announcement on the Site CMS row", defaultValue: "" },
   heading: { type: ControlType.String, title: "Heading", description: "| = line break, *words* = lime highlight", defaultValue: "Get seen by|the *right crowd.*", displayTextArea: true },
   subCopy: { type: ControlType.String, title: "Sub copy", defaultValue: "Reachwise is a digital marketing agency. We run SEO, social media and paid ads that put your brand in front of the people who buy, and we report every result in plain numbers.", displayTextArea: true },
-  primary: { type: ControlType.String, title: "Primary button", defaultValue: "Book a strategy call" },
+  primary: { type: ControlType.String, title: "Primary button", defaultValue: "Let's join us" },
   primaryLink: { type: ControlType.Link, title: "Primary link", description: "Empty = Booking Link on the Site CMS row" },
   secondary: { type: ControlType.String, title: "Second button", defaultValue: "See our work" },
   secondaryLink: { type: ControlType.Link, title: "Second link", defaultValue: "/work" },
@@ -609,5 +609,5 @@ addPropertyControls(RwHero, {
   hint: { type: ControlType.String, title: "Hint", defaultValue: "Move to reach · click to launch a campaign" },
   showNav: { type: ControlType.Boolean, title: "Show nav", defaultValue: true },
   navLinks: { type: ControlType.String, title: "Nav links", description: "Label:/path, …", defaultValue: "Services:/services, Work:/work, Pricing:/pricing, About:/about, Blog:/blog" },
-  navCta: { type: ControlType.String, title: "Nav button", defaultValue: "Book a call" },
+  navCta: { type: ControlType.String, title: "Nav button", defaultValue: "Let's join us" },
 })

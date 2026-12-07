@@ -350,7 +350,7 @@ const hdActive = (path: string, h: string) => { const a = hdNorm(path), b = hdNo
 // luminance of a computed rgb()/rgba() colour; null when it is (mostly) transparent
 const hdLum = (v: string): number | null => { const m = String(v || "").match(/rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:\s*[,/]\s*([\d.]+%?))?/); if (!m) return null; let a = m[4] === undefined ? 1 : parseFloat(m[4]); if (m[4] && m[4].endsWith("%")) a /= 100; if (a < 0.5) return null; const [r, g, b] = [m[1], m[2], m[3]].map((x) => { const c = parseFloat(x) / 255; return c <= 0.03928 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4) }); return 0.2126 * r + 0.7152 * g + 0.0722 * b }
 export default function RwHeader(props: HeaderProps) {
-  const { links = "Services:/services, Work:/work, Pricing:/pricing, About:/about, Blog:/blog", ctaLabel = "Book a call", ctaLink = "", menuLabel = "Menu", closeLabel = "Close",
+  const { links = "Services:/services, Work:/work, Pricing:/pricing, About:/about, Blog:/blog", ctaLabel = "Let's join us", ctaLink = "", menuLabel = "Menu", closeLabel = "Close",
     contactLabel = "Say hello", followLabel = "Follow", timeLabel = "Local time", bpHint = "auto" } = props
   const c = colorsOf(props); const { D, B, M } = fontsOf(props); useFonts(); const live = useLive(); const rm = useReduced(); const still = useStill(); const site = useSite()
   const root = useRef<HTMLDivElement>(null); const top = useRef<HTMLElement>(null); const drw = useRef<HTMLDivElement>(null); const burger = useRef<HTMLButtonElement>(null)
@@ -523,7 +523,7 @@ const CSS_HD = `
 addPropertyControls(RwHeader, {
   ...COLOR_CONTROLS, ...FONT_CONTROLS, ...BP_CONTROL,
   links: { type: ControlType.String, title: "Links", description: "Label:/path, … (the link of the page you are on gets a lime dot)", displayTextArea: true, defaultValue: "Services:/services, Work:/work, Pricing:/pricing, About:/about, Blog:/blog" },
-  ctaLabel: { type: ControlType.String, title: "Button", defaultValue: "Book a call" },
+  ctaLabel: { type: ControlType.String, title: "Button", defaultValue: "Let's join us" },
   ctaLink: { type: ControlType.Link, title: "Button link", description: "Empty = Booking Link on the Site CMS row" },
   menuLabel: { type: ControlType.String, title: "Menu label", defaultValue: "Menu" },
   closeLabel: { type: ControlType.String, title: "Close label", defaultValue: "Close" },

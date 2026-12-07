@@ -30,7 +30,7 @@ function StepVisual({ type }: { type: (typeof steps)[number]['visual'] }) {
   if (type === 'partners') {
     return (
       <div className="space-y-2 rounded-2xl border border-line bg-white p-4">
-        {['Fitloop · 94% fit', 'Lumen Skin · 91% fit', 'Orbit Legal · 88% fit'].map((row, i) => (
+        {['Notion · 94% fit', 'Figma · 91% fit', 'Stripe · 88% fit'].map((row, i) => (
           <div
             key={row}
             className={`flex items-center justify-between rounded-xl px-3 py-3 text-[14px] ${
@@ -52,7 +52,7 @@ function StepVisual({ type }: { type: (typeof steps)[number]['visual'] }) {
           AI draft · LinkedIn
         </div>
         <p className="mt-3 text-[14px] leading-relaxed text-cream/85">
-          “We teamed up with @Fitloop to share how warm partner traffic beat our paid
+          “We teamed up with @Notion to share how warm partner traffic beat our paid
           acquisition by 6.2× — here&apos;s the playbook…”
         </p>
         <div className="mt-4 flex gap-2">
@@ -92,9 +92,9 @@ function StepVisual({ type }: { type: (typeof steps)[number]['visual'] }) {
   return (
     <div className="space-y-2 rounded-2xl border border-line bg-white p-4">
       {[
-        'Launch · Fitloop open beta',
+        'Launch · Notion open beta',
         'Offer · 20% for partner readers',
-        'Update · Northside Dental case',
+        'Update · TargetGrid case',
       ].map((row) => (
         <div key={row} className="rounded-xl bg-bone px-3 py-3 text-[14px]">
           {row}

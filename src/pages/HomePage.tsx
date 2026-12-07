@@ -23,8 +23,8 @@ export function HomePage() {
           heading: 'Get seen by|the *right partners.*',
           eyebrow: 'Early access · 12 spots left',
           subCopy:
-            'PromoPact is an AI-powered B2B marketing exchange. Companies promote each other, warm audiences together, and grow organically — without spending on ads.',
-          primary: 'Let's join us',
+            'How startups grow without ads: exchange promotions with fit partners, reach warm buyers, and rank through organic attention — not spend.',
+          primary: "Let's join us",
           primaryLink: '/#cta',
           secondary: 'See how it works',
           secondaryLink: '/services',

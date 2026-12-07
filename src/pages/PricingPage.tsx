@@ -16,7 +16,7 @@ export function PricingPage() {
           eyebrow: '(08) Pricing',
           title: 'Simple monthly|*retainers*.',
           lead: 'Pick the channels you need. Every plan comes with a strategist, a live dashboard and plain-number reports. No long contracts.',
-          primary: 'Let's join us',
+          primary: "Let's join us",
           primaryLink: '/#cta',
           secondary: 'Compare plans',
           secondaryLink: '#compare',

@@ -319,9 +319,24 @@ export const pricing = [
 
 export const faqs = [
   {
-    q: 'How long until we see results?',
-    tag: 'General',
-    a: 'Most teams publish their first mutual promo within a week. Reach compounds as you add partners — many see measurable traffic in the first 2–4 weeks.',
+    q: 'How do I grow a startup without ads?',
+    tag: 'Growth',
+    a: 'Match with fit partners, exchange promotions, and reach warm audiences. PromoPact drafts posts you both approve so startups grow from shared attention instead of paid spend.',
+  },
+  {
+    q: 'How can a company grow faster?',
+    tag: 'Growth',
+    a: 'Compound partner reach: each mutual promo puts your brand in front of another company’s buyers. Most teams publish in a week and see traffic in 2–4 weeks.',
+  },
+  {
+    q: 'How do I start growing my business online?',
+    tag: 'Growth',
+    a: 'Register your company, find promo partners, let AI draft multi-platform posts, approve together, then publish. That loop is how businesses grow on PromoPact.',
+  },
+  {
+    q: 'How do I rank my startup and get discovered?',
+    tag: 'Growth',
+    a: 'Rank through consistent partner content, Product Hunt and social proof, plus SEO-friendly pages. Exchanges build mentions and trust signals search and AI engines notice.',
   },
   {
     q: 'Do we have to sign a long contract?',
@@ -334,24 +349,9 @@ export const faqs = [
     a: 'There is no ad spend. PromoPact is built for organic exchange — you promote partners, they promote you.',
   },
   {
-    q: 'Which industries do you work with?',
-    tag: 'General',
-    a: 'B2B and growth-stage brands across SaaS, services, local, D2C and professional firms. Matching prioritizes audience fit.',
-  },
-  {
     q: 'Who creates the content?',
     tag: 'Process',
     a: 'Our AI drafts posts for LinkedIn, Instagram, Reddit, X and Product Hunt. Both companies edit and must approve before publish.',
-  },
-  {
-    q: 'How do you report results?',
-    tag: 'Process',
-    a: 'Every exchange gets plain-number reporting: reach, clicks, leads and partner attribution inside your dashboard.',
-  },
-  {
-    q: 'Can you work with our in-house team?',
-    tag: 'Process',
-    a: 'Yes. Invite teammates, assign approvers and keep brand control while PromoPact handles matching and drafts.',
   },
   {
     q: 'What happens on the first call?',
@@ -365,26 +365,26 @@ export const insights = [
     category: 'Growth',
     date: 'Sep 18, 2026',
     read: '7 min read',
-    title: 'Stop buying attention: the case for mutual promotion',
+    title: 'How to grow a startup without buying ads',
     excerpt:
-      'Why exchanging reach with fit partners beats cold ads for early-stage B2B brands.',
+      'Exchange reach with fit partners — the short path to grow your company organically.',
     hot: true,
   },
   {
-    category: 'AI',
+    category: 'Growth',
     date: 'Sep 04, 2026',
     read: '5 min read',
-    title: 'How we write partner posts that still sound like you',
+    title: 'How to grow your business with partner reach',
     excerpt:
-      'Brand voice, approval loops and the 3 checks before anything goes live.',
+      'A simple loop: match, draft, approve, publish — and compound warm audiences.',
   },
   {
-    category: 'Community',
+    category: 'SEO',
     date: 'Aug 21, 2026',
     read: '6 min read',
-    title: 'Warm intros > cold clicks',
+    title: 'How to rank your startup in search & social',
     excerpt:
-      'What changes when your next lead already trusts a brand that trusts you.',
+      'Mentions, proof and partner content that help startups get discovered.',
   },
 ]
 

@@ -5,6 +5,7 @@ import RwSmooth from '../framer-port/RwSmooth'
 import RwPageTrans from '../framer-port/RwPageTrans'
 import RwHeader from '../framer-port/RwHeader'
 import RwFooter from '../framer-port/RwFooter'
+import { Seo } from '../seo/Seo'
 
 const full = { width: '100%' } as const
 
@@ -40,6 +41,7 @@ export function SiteShell() {
 
   return (
     <div className="min-h-screen bg-[#08090a]">
+      <Seo />
       <RwLoader
         enabled
         label="Exchanging the right attention"
@@ -58,7 +60,7 @@ export function SiteShell() {
         {...({
           style: full,
           links: 'Services:/services, Work:/work, Pricing:/pricing, About:/about, Blog:/blog',
-          ctaLabel: 'Let's join us',
+          ctaLabel: "Let's join us",
           ctaLink: '/#cta',
         } as any)}
       />

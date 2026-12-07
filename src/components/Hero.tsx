@@ -6,7 +6,7 @@ import { FancyButton } from './ui/FancyButton'
 const HERO_IMG =
   'https://framerusercontent.com/images/0OweuTthx3Dz38pzze75lZw78M.webp?scale-down-to=2048'
 
-const line1 = ['Stop', 'buying', 'attention.']
+const line1 = ['Stop buying attention.']
 const line2 = [
   { word: 'Start', accent: false },
   { word: 'exchanging', accent: true },
@@ -143,11 +143,11 @@ export function Hero() {
           </motion.p>
 
           <h1
-            className="font-display m-0 text-[clamp(2.875rem,8.4vw,8.875rem)] leading-[0.9] font-semibold tracking-[-0.055em] text-balance"
+            className="font-display m-0 text-[clamp(2.5rem,6.2vw,6.25rem)] leading-[0.92] font-semibold tracking-[-0.05em]"
             style={{ textShadow: '0 2px 40px color-mix(in srgb, #08090a 45%, transparent)' }}
             aria-label="Stop buying attention. Start exchanging it!"
           >
-            <span className="block overflow-hidden pb-1">
+            <span className="block overflow-hidden whitespace-nowrap pb-1">
               {line1.map((word, i) => (
                 <span key={word} className="mr-[0.22em] inline-block overflow-hidden align-bottom last:mr-0">
                   <motion.span
@@ -165,7 +165,7 @@ export function Hero() {
                 </span>
               ))}
             </span>
-            <span className="block overflow-hidden">
+            <span className="block overflow-hidden whitespace-nowrap">
               {line2.map((item, i) => (
                 <span
                   key={item.word}
@@ -207,7 +207,7 @@ export function Hero() {
             initial={{ opacity: 0, y: 18 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.85, duration: 0.8 }}
-            className="m-0 max-w-[600px] text-[16px] leading-[1.5] text-cream/85 md:text-[18px]"
+            className="m-0 max-w-[520px] text-[15px] leading-[1.45] text-cream/85 md:text-[16px]"
             style={{ textShadow: '0 1px 18px color-mix(in srgb, #08090a 70%, transparent)' }}
           >
             An AI-powered B2B marketing exchange platform where companies collaborate to promote

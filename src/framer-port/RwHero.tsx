@@ -548,13 +548,13 @@ const CSS_HERO = `
 .rwh-in{position:absolute;z-index:3;inset:0;display:grid;place-items:center;padding:110px var(--g) 180px;pointer-events:none}
 .rwh-copy{display:flex;flex-direction:column;align-items:center;text-align:center;gap:24px;max-width:1100px;pointer-events:auto}
 .rwh-ann{display:inline-flex;align-items:center;gap:10px;margin:0;padding:8px 14px 8px 12px;border-radius:999px;font-size:12px;letter-spacing:.04em;background:color-mix(in srgb,var(--rw-night) 45%,transparent);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--rw-cloud) 16%,transparent)}
-.rwh-h1{margin:0;font-size:clamp(64px,8.4vw,142px);line-height:.9;letter-spacing:-.055em;font-weight:var(--rw-font-dw,700);text-wrap:balance;text-shadow:0 2px 40px color-mix(in srgb,var(--rw-night) 45%,transparent)}
-.rwh-line{display:block}
+.rwh-h1{margin:0;font-size:clamp(40px,6.2vw,100px);line-height:.92;letter-spacing:-.05em;font-weight:var(--rw-font-dw,700);text-wrap:unset;text-shadow:0 2px 40px color-mix(in srgb,var(--rw-night) 45%,transparent)}
+.rwh-line{display:block;white-space:nowrap}
 .rwh-w{display:inline-block;overflow:hidden;padding:0 .02em .1em;margin-bottom:-.1em;vertical-align:top}
 .rwh-wi{display:inline-block;transform:translateY(105%);transition:transform 1.1s cubic-bezier(.2,.8,.2,1)} .rwh.is-in .rwh-wi{transform:none}
 .rwh-wi.is-acc{position:relative;color:var(--rw-ink);padding:0 .08em;margin:0 -.04em;isolation:isolate;text-shadow:none}
 .rwh-wi.is-acc::before{content:"";position:absolute;z-index:-1;left:0;right:0;top:.12em;bottom:.02em;border-radius:.16em;background:var(--rw-brass);transform:scaleX(0);transform-origin:left;transition:transform .9s cubic-bezier(.7,0,.2,1) .95s} .rwh.is-in .rwh-wi.is-acc::before{transform:none}
-.rwh-sub{margin:0;max-width:600px;font-size:18px;line-height:1.5;color:color-mix(in srgb,var(--rw-cloud) 86%,transparent);text-shadow:0 1px 18px color-mix(in srgb,var(--rw-night) 70%,transparent)}
+.rwh-sub{margin:0;max-width:520px;font-size:16px;line-height:1.45;color:color-mix(in srgb,var(--rw-cloud) 86%,transparent);text-shadow:0 1px 18px color-mix(in srgb,var(--rw-night) 70%,transparent)}
 .rwh-btns{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:6px} .rwh-btns .rw-btn{--ring:var(--rw-night)}
 /* chips */
 .rwh-chips{position:absolute;inset:0;z-index:2;pointer-events:none}
@@ -580,12 +580,12 @@ const CSS_HERO = `
 .rwh-cur[data-m="btn"] .rwh-cur-r{width:10px;height:10px;background:var(--rw-brass);box-shadow:none} .rwh-cur[data-m="btn"] .rwh-cur-r b{opacity:0} .rwh-cur[data-m="btn"] .rwh-cur-d{opacity:0}
 .rwh-cur.is-ping .rwh-cur-r::after{content:"";position:absolute;inset:0;border-radius:50%;box-shadow:0 0 0 2px var(--rw-brass);animation:rwh-ping .9s cubic-bezier(.2,.6,.3,1)}
 /* tablet */
-.rwh.is-tab .rwh-links{display:none} .rwh.is-tab .rwh-navcta{margin-left:auto} .rwh.is-tab .rwh-h1{font-size:clamp(60px,9vw,92px)} .rwh.is-tab .rwh-strip{grid-template-columns:1fr 1fr} .rwh.is-tab .rwh-tags{display:none}
+.rwh.is-tab .rwh-links{display:none} .rwh.is-tab .rwh-navcta{margin-left:auto} .rwh.is-tab .rwh-h1{font-size:clamp(44px,6.8vw,78px)} .rwh.is-tab .rwh-strip{grid-template-columns:1fr 1fr} .rwh.is-tab .rwh-tags{display:none}
 /* phone */
 .rwh.is-ph{height:auto;min-height:100svh;display:flex;flex-direction:column}
 .rwh.is-ph .rwh-nav{position:relative;padding:14px calc(var(--g) + 9px) 0;gap:12px} .rwh.is-ph .rwh-links{display:none} .rwh.is-ph .rwh-navcta{margin-left:auto} .rwh.is-ph .rwh-logo{font-size:19px}
 .rwh.is-ph .rwh-in{position:relative;inset:auto;padding:56px var(--g) 36px;flex:1}
-.rwh.is-ph .rwh-copy{gap:18px} .rwh.is-ph .rwh-h1{font-size:clamp(46px,13.4vw,60px)} .rwh.is-ph .rwh-sub{font-size:16px}
+.rwh.is-ph .rwh-copy{gap:18px} .rwh.is-ph .rwh-h1{font-size:clamp(28px,7.6vw,42px)} .rwh.is-ph .rwh-sub{font-size:15px;max-width:34ch}
 .rwh.is-ph .rwh-btns{flex-direction:column;align-items:stretch;width:100%} .rwh.is-ph .rwh-btns .rw-btn{width:100%}
 .rwh.is-ph .rwh-strip{position:relative;grid-template-columns:1fr;gap:16px;padding:0 var(--g) 28px} .rwh.is-ph .rwh-tags{flex-wrap:wrap} .rwh.is-ph .rwh-proof{align-items:flex-start;text-align:left}
 .rwh.is-ph .rwh-chip{font-size:12px} .rwh.is-ph .rwh-stillring{width:300px;height:300px}

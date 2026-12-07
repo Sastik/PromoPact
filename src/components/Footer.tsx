@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { Calendar } from 'lucide-react'
+import { UserPlus } from 'lucide-react'
 import { Logo } from './ui/Logo'
 
 const columns = [
@@ -56,7 +56,7 @@ export function Footer() {
             >
               Let's join us
               <span className="grid h-8 w-8 place-items-center rounded-full bg-ink text-lime">
-                <Calendar className="h-3.5 w-3.5" />
+                <UserPlus className="h-3.5 w-3.5" />
               </span>
             </a>
           </div>

@@ -95,7 +95,7 @@ const BP_CONTROL: any = { bpHint: { type: ControlType.Enum, title: "Breakpoint H
 
 // ---- Button system: THE PING — a pill. On hover a pink notification dot pops on its right edge with a rolling "+1", a lime ring pings out of the dot, the accent fill sweeps in from the left and the label rolls up. Magnetic on desktop, squish on press. Solid = ink (fill lime), ghost = glass/hairline (fill paper), quiet = small nav pill. ----
 const Glyph = ({ k }: { k?: string }) => k === "mail" ? (<svg viewBox="0 0 24 24" aria-hidden fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="3" y="5" width="18" height="14" rx="3" /><path d="M4 7l8 6 8-6" /></svg>)
-  : k === "cal" ? (<svg viewBox="0 0 24 24" aria-hidden fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="3" /><path d="M3.5 10h17M8 3v4M16 3v4" /></svg>)
+  : k === "cal" || k === "join" ? (<svg viewBox="0 0 24 24" aria-hidden fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg>)
   : k === "play" ? (<svg viewBox="0 0 24 24" aria-hidden><path fill="currentColor" d="M8 5.5v13l10.5-6.5z" /></svg>)
   : (<svg viewBox="0 0 24 24" aria-hidden fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><path d="M7 17L17 7M9 7h8v8" /></svg>)
 // In-page CTA jumps ("#download", "/#download"): scroll to the section when it is on this page, otherwise go to it on the home page.
@@ -376,7 +376,7 @@ export default function RwFaq(props: FaqProps) {
               <p className="rwfq-cl" style={M}><i className="rwfq-ring" aria-hidden />{cardLabel}</p>
               <p className="rwfq-ct" style={Dh}>{cardTitle}</p>
               {cardBody && <p className="rwfq-cb">{cardBody}</p>}
-              <Btn href={book} label={button} kind="solid" icon="cal" className="rwfq-btn" />
+              <Btn href={book} label={button} kind="solid" icon="join" className="rwfq-btn" />
               {mail && <p className="rwfq-mail">{emailLabel} <a href={`mailto:${mail}`}>{mail}</a></p>}
               {replyNote && <p className="rwfq-rep" style={M}><i className="rw-port" aria-hidden />{replyNote}</p>}
             </div>

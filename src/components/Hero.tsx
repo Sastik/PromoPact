@@ -1,16 +1,16 @@
 import { useEffect, useMemo, useState } from 'react'
 import { motion } from 'framer-motion'
-import { ArrowUpRight, Calendar } from 'lucide-react'
+import { ArrowUpRight, UserPlus } from 'lucide-react'
 import { FancyButton } from './ui/FancyButton'
 
 const HERO_IMG =
   'https://framerusercontent.com/images/0OweuTthx3Dz38pzze75lZw78M.webp?scale-down-to=2048'
 
-const line1 = ['Get', 'seen', 'by']
+const line1 = ['Stop', 'buying', 'attention.']
 const line2 = [
-  { word: 'the', accent: false },
-  { word: 'right', accent: true },
-  { word: 'partners.', accent: true },
+  { word: 'Start', accent: false },
+  { word: 'exchanging', accent: true },
+  { word: 'it!', accent: true },
 ]
 
 const chips = [
@@ -145,7 +145,7 @@ export function Hero() {
           <h1
             className="font-display m-0 text-[clamp(2.875rem,8.4vw,8.875rem)] leading-[0.9] font-semibold tracking-[-0.055em] text-balance"
             style={{ textShadow: '0 2px 40px color-mix(in srgb, #08090a 45%, transparent)' }}
-            aria-label="Get seen by the right partners."
+            aria-label="Stop buying attention. Start exchanging it!"
           >
             <span className="block overflow-hidden pb-1">
               {line1.map((word, i) => (
@@ -210,8 +210,8 @@ export function Hero() {
             className="m-0 max-w-[600px] text-[16px] leading-[1.5] text-cream/85 md:text-[18px]"
             style={{ textShadow: '0 1px 18px color-mix(in srgb, #08090a 70%, transparent)' }}
           >
-            PromoPact is an AI-powered B2B marketing exchange. Companies promote each other,
-            warm audiences together, and grow organically — without spending on ads.
+            An AI-powered B2B marketing exchange platform where companies collaborate to promote
+            each other and grow organically without spending on ads.
           </motion.p>
 
           <motion.div
@@ -220,7 +220,7 @@ export function Hero() {
             transition={{ delay: 1, duration: 0.75 }}
             className="mt-1.5 flex w-full max-w-md flex-col justify-center gap-3 sm:max-w-none sm:flex-row"
           >
-            <FancyButton href="#cta" variant="solid" icon={<Calendar className="h-4 w-4" />}>
+            <FancyButton href="#cta" variant="solid" icon={<UserPlus className="h-4 w-4" />}>
               Let's join us
             </FancyButton>
             <FancyButton href="#how" variant="ghost" icon={<ArrowUpRight className="h-4 w-4" />}>

@@ -20,10 +20,10 @@ export function HomePage() {
     <main>
       <RwHero
         {...({
-          heading: 'Get seen by|the *right partners.*',
+          heading: 'Stop buying attention.|Start *exchanging* it!',
           eyebrow: 'Early access · 12 spots left',
           subCopy:
-            'How startups grow without ads: exchange promotions with fit partners, reach warm buyers, and rank through organic attention — not spend.',
+            'An AI-powered B2B marketing exchange platform where companies collaborate to promote each other and grow organically without spending on ads.',
           primary: "Let's join us",
           primaryLink: '/#cta',
           secondary: 'See how it works',

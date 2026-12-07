@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { Calendar, Menu, X } from 'lucide-react'
+import { Menu, UserPlus, X } from 'lucide-react'
 import { Logo } from './ui/Logo'
 import { FancyButton } from './ui/FancyButton'
 
@@ -53,7 +53,7 @@ export function Navbar() {
           <FancyButton
             href="#cta"
             variant="quiet"
-            icon={<Calendar className="h-3.5 w-3.5" />}
+            icon={<UserPlus className="h-3.5 w-3.5" />}
             className="hidden sm:inline-flex"
           >
             Let's join us

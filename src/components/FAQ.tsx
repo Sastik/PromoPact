@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { Calendar, ChevronDown } from 'lucide-react'
+import { ChevronDown, UserPlus } from 'lucide-react'
 import { AnimatePresence, motion } from 'framer-motion'
 import { SectionLabel } from './ui/SectionLabel'
 import { Reveal } from './ui/Reveal'
@@ -31,7 +31,7 @@ export function FAQ() {
             >
               Let's join us
               <span className="grid h-8 w-8 place-items-center rounded-full bg-ink text-lime">
-                <Calendar className="h-3.5 w-3.5" />
+                <UserPlus className="h-3.5 w-3.5" />
               </span>
             </a>
             <div className="mt-6 text-[14px] text-muted">
